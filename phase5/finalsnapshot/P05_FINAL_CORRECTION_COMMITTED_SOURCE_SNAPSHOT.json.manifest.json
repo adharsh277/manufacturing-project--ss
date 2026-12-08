@@ -1,0 +1,45 @@
+{
+  "repository": "D:\\INFOCREON\\Manufacturing-Platform",
+  "branch": "phase/P05-cutting-bundles-floor-custody",
+  "commitSha": "d91e64a4ea084a289626e3f5d4d81b259e83d33b",
+  "parentCommitSha": "a823b420d120375283cd6c70f2f81d0e942a6a63",
+  "commitMessage": "fix(p05): address senior review corrections",
+  "repomixVersion": "1.19.0",
+  "outputFormat": "json",
+  "snapshotFilename": "P05_FINAL_CORRECTION_COMMITTED_SOURCE_SNAPSHOT.json",
+  "historicalXmlFilename": "P05_FINAL_CORRECTION_COMMITTED_SOURCE_SNAPSHOT.xml",
+  "historicalXmlSha256": "F485CC291FEEB2FBB2F4968725B494670D043B5F5B4F9EBEC3C4773C240EC413",
+  "generatedAtUtc": "2026-12-08T11:21:41Z",
+  "exportMethod": "git archive --format=tar d91e64a4ea084a289626e3f5d4d81b259e83d33b",
+  "exportedCommittedFileCount": 615,
+  "sourceFileCount": 555,
+  "totalTokenCount": 2829459,
+  "totalCharacterCount": 11485501,
+  "snapshotByteSize": 11494611,
+  "sha256": "4D00EFB23D2091B8C86424F0297E6B552114C1D2AECDF8FCF7FFF1B76CC9A877",
+  "previousBaselineSha256": "658C8B800BFE5EFE4C70251CC529DBA729A865F4A3D17C7C5BAF85307D731970",
+  "distinctFromPreviousBaseline": true,
+  "configurationAndExclusionPolicy": {
+    "customConfigFilePresent": false,
+    "style": "json",
+    "ignoreGlobs": [
+      "**/bin/**",
+      "**/obj/**",
+      "**/node_modules/**",
+      "**/.git/**",
+      "**/TestResults/**",
+      "artifacts/repomix/**",
+      "docs/P05/P05_FINAL_CORRECTION_COMMITTED_SOURCE_SNAPSHOT*"
+    ],
+    "repomixSecurityCheck": "No suspicious files detected"
+  },
+  "validationResults": {
+    "jsonParserValid": true,
+    "parserUsed": "Python stdlib json.loads",
+    "nonEmpty": true,
+    "sha256IndependentlyRecalculated": true,
+    "forbiddenArtifactsFound": 0,
+    "all11CorrectionFilesPresent": true,
+    "missingCorrectionFiles": []
+  }
+}
