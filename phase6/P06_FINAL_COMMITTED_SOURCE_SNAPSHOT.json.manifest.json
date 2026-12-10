@@ -1,0 +1,21 @@
+{
+  "repository": "D:\\INFOCREON\\Manufacturing-Platform",
+  "branch": "phase/P06-outside-processing-vendor-custody",
+  "commitSha": "be9754005cde5901af9c203d6ee6806262f5ff03",
+  "parentCommitSha": "4dab6bb007b8a353ac5d997a06b7956ec5aee6cd",
+  "commitMessage": "fix(p06): address senior review corrections and finalize validation",
+  "remoteSynced": true,
+  "sourceExportMethod": "git archive --format=tar be9754005cde5901af9c203d6ee6806262f5ff03",
+  "repomixVersion": "1.19.0",
+  "outputFilename": "docs/P06/P06_FINAL_COMMITTED_SOURCE_SNAPSHOT.json",
+  "outputFormat": "json",
+  "generatedAtUtc": "2026-12-10T07:11:38Z",
+  "includedFileCount": 625,
+  "reportedTotalTokens": 3711444,
+  "reportedTotalChars": 15332034,
+  "byteSize": 15342164,
+  "sha256": "5694A166CC36D4829FA4B7649BE2A09B316606AFF09C8EDA4CEFB626103B0374",
+  "strictJsonValidation": "PASSED",
+  "excludedArtifactsCheck": "PASSED (0 previous Repomix snapshots, .git, .env, build, or temp artifacts included)",
+  "securityCheck": "No suspicious files detected"
+}
