@@ -1,0 +1,28 @@
+﻿{
+    "snapshot":  "docs/P07/P07_PR_READINESS_WORKING_TREE_SNAPSHOT.json",
+    "generatedAtUtc":  "2026-12-11T14:15:03.2496340Z",
+    "tool":  "repomix v1.19.0",
+    "revisionType":  "WORKING_TREE_NOT_COMMITTED",
+    "explicitStatement":  "This snapshot represents the uncommitted P07 working tree on top of committed HEAD 888bfcd7d49e1f584adeca2151f6763215bed0fe and NOT a committed Git revision.",
+    "branch":  "phase/P07-quality-rework-finished-goods",
+    "committedHead":  "888bfcd7d49e1f584adeca2151f6763215bed0fe",
+    "parentCommit":  "d32dbe9d1a12ddc5f603bba1410ceee300d6365f",
+    "fileCount":  670,
+    "tokenCount":  4174944,
+    "charCount":  17392820,
+    "byteSize":  17403302,
+    "sha256":  "3C18C1B022EED7422F12D3D91F1A96012CB61F14409E2FFC1F7A9306FEC9AB3A",
+    "securityCheck":  "No suspicious files detected",
+    "exclusions":  [
+                       ".git",
+                       "bin/**",
+                       "obj/**",
+                       "node_modules/**",
+                       "TestResults/**",
+                       "**/*.trx",
+                       "docs/**/*SNAPSHOT*.json",
+                       "docs/**/*SNAPSHOT*.json.manifest.json",
+                       "*.env",
+                       ".env*"
+                   ]
+}
