@@ -1,0 +1,40 @@
+﻿{
+    "snapshot":  "docs/P07/P07_FINAL_COMMITTED_SOURCE_SNAPSHOT.json",
+    "generatedAtUtc":  "2026-12-11T18:25:18.0979912Z",
+    "tool":  "repomix v1.19.0",
+    "revisionType":  "COMMITTED_SOURCE_VIA_GIT_ARCHIVE",
+    "branch":  "phase/P07-quality-rework-finished-goods",
+    "committedHead":  "0b39160280d2001dc5a41f3b9e1d31888d364db0",
+    "p07Baseline":  "67bea275c923800cbfcdccfd75239043cd56f7d5",
+    "p06Predecessor":  {
+                           "evidenceCommit":  "db0543088dd31d03dd5f92bcd948757ccc2e2346",
+                           "acceptedApp":  "be9754005cde5901af9c203d6ee6806262f5ff03",
+                           "mergedMain":  "e44f856ee59cba5f8028b7a7186a7e398b9adc80"
+                       },
+    "fileCount":  670,
+    "tokenCount":  4179566,
+    "charCount":  17402048,
+    "byteSize":  17412530,
+    "sha256":  "2AF36DF8F53B5C5727F4D68161A1A3B0D546BB27B7E9448E0041448F141EC017",
+    "securityCheck":  "No suspicious files detected",
+    "exclusions":  [
+                       ".git",
+                       "bin/**",
+                       "obj/**",
+                       "node_modules/**",
+                       "TestResults/**",
+                       "**/*.trx",
+                       "docs/**/*SNAPSHOT*.json",
+                       "docs/**/*SNAPSHOT*.json.manifest.json",
+                       "*.env",
+                       ".env*"
+                   ],
+    "uncommittedFilesNotIncluded":  [
+                                        "tests/Manufacturing.Tests/OutsideProcessing/P06VendorIssueAndOutboundCustodyTests.cs",
+                                        "tests/Manufacturing.Tests/Quality/P07IntegratedVA08AcceptanceTests.cs",
+                                        "docs/P07/P07_15_FINAL_INTEGRATED_ACCEPTANCE_AND_PHASE_CLOSURE_REPORT.md",
+                                        "docs/P07/gap-analysis/P07_NON_BLOCKING_GAP_REGISTER.md",
+                                        "docs/P07/gap-analysis/P07_REGRESSION_FAILURE_RECONCILIATION.md",
+                                        "docs/P07/acceptance/*"
+                                    ]
+}
