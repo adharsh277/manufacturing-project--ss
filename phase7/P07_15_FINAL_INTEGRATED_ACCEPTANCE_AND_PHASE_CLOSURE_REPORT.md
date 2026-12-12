@@ -5,10 +5,9 @@
 **Branch:** `phase/P07-quality-rework-finished-goods`
 **P07 Starting Baseline:** `67bea275c923800cbfcdccfd75239043cd56f7d5` (`Merge pull request #20`)
 **P06 Predecessor:** Accepted `be9754005cde5901af9c203d6ee6806262f5ff03` | Merged `e44f856ee59cba5f8028b7a7186a7e398b9adc80` | Evidence `db0543088dd31d03dd5f92bcd948757ccc2e2346`
-**Current Committed HEAD:** `0b39160280d2001dc5a41f3b9e1d31888d364db0` (`phase/P07-quality-rework-finished-goods`; `0` production `src/` or migration diffs after this commit)
-**Committed-Source Repomix Snapshot:** `docs/P07/P07_FINAL_COMMITTED_SOURCE_SNAPSHOT.json` (`git archive 0b39160280d2001dc5a41f3b9e1d31888d364db0`, `670` files, `4,179,566` tokens, `17,412,530` bytes, SHA-256 `2AF36DF8F53B5C5727F4D68161A1A3B0D546BB27B7E9448E0041448F141EC017`)
-**Uncommitted Test/Doc Working-Tree Differences (NOT in Committed Snapshot):** Test-only continuous-UOM fixture fix (`P06VendorIssueAndOutboundCustodyTests.cs:742-746`), opt-in VA-08 readback exporter (`P07IntegratedVA08AcceptanceTests.cs`), and Prompt 01–03 evidence/closure docs (`STAGED=0`)
-**Senior Engineering Review Status:** **READY FOR SENIOR ENGINEERING REVIEW** *(formal engineering acceptance is NOT granted on behalf of the senior reviewer)*
+**Current Committed HEAD:** `b4d9b0709bc26690f999b1af6e158b058d8fc3b5` (`phase/P07-quality-rework-finished-goods`; commits after `0b39160280d2001dc5a41f3b9e1d31888d364db0`: `312145e` test/evidence commit + `b4d9b07` frontend-only UI polish on `index.html` and `p07-quality-finishing.js`; `0` backend/API/DTO/service/DB/migration/auth changes)
+**Committed-Source Repomix Snapshot:** Prior snapshot `docs/P07/P07_FINAL_COMMITTED_SOURCE_SNAPSHOT.json` (`0b39160280d2001dc5a41f3b9e1d31888d364db0`) is **superseded**; fresh final committed-source Repomix + SHA-256 manifest pending user commit of the final reconciled closure docs & in-repo Set04 tracker.
+**Senior Review Decision:** **`P07 FUNCTIONAL SCOPE ACCEPTED WITH DOCUMENTED LIMITATIONS — FINAL BASELINE RECONCILIATION REQUIRED BEFORE MERGE AND P08`**
 **Formal Business Acceptance:** **`NOT FORMALLY ACCEPTED BY BUSINESS OWNER`**
 
 ---

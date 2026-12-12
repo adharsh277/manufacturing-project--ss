@@ -1,0 +1,28 @@
+﻿{
+    "snapshotFilename":  "P07_FINAL_BASELINE_175506b_SNAPSHOT.json",
+    "outputPath":  "docs/P07/P07_FINAL_BASELINE_175506b_SNAPSHOT.json",
+    "generatedAtUtc":  "2026-12-12T05:20:31.4381298Z",
+    "repomixVersion":  "1.19.0",
+    "revisionType":  "COMMITTED_SOURCE_VIA_GIT_ARCHIVE",
+    "branch":  "phase/P07-quality-rework-finished-goods",
+    "sourceCommitSha":  "175506b79783e10d381d4c85ffd2805b93a9d6e5",
+    "fileCount":  676,
+    "tokenCount":  4202602,
+    "charCount":  17476878,
+    "byteSize":  17487396,
+    "jsonValidation":  "VALID",
+    "securityCheck":  "No suspicious files detected",
+    "sha256":  "D2B87754E5AF4F469AD76778D3DBAB604E314203C0F3422FB82980B306045B3F",
+    "exclusions":  [
+                       ".git",
+                       "bin/**",
+                       "obj/**",
+                       "node_modules/**",
+                       "TestResults/**",
+                       "**/*.trx",
+                       "docs/**/*SNAPSHOT*.json",
+                       "docs/**/*SNAPSHOT*.json.manifest.json",
+                       "*.env",
+                       ".env*"
+                   ]
+}
