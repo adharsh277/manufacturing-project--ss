@@ -78,3 +78,20 @@
   - Shopify live Admin API qualification.
   - DEC-06 and Jobin business-owner UAT.
   - Prompt 02 Option A (`RecordPaymentEvidenceAsync` request-level idempotency under P02 ownership) pending explicit senior decision.
+
+---
+
+## Authoritative Final Handover Snapshot (Conditional Acceptance & P09 Handover — `4c2221d`)
+
+- **Branch:** `phase/P08-physical-dispatch-shopify-tracking`
+- **Exact Pushed Documentation Commit SHA:** `4c2221ddceeb8902a236f3bfb15af20d6d80f713` (`docs(p08): complete final handover reconciliation`)
+- **Inherited P08 Implementation Baseline SHA:** `7d9fceb7f6f727dfe65b4261b046e6bebbdf9766` (preserved untouched in `docs/P08/P08_FINAL_COMMITTED_7d9fceb_SNAPSHOT.json`)
+- **Authoritative Handover Repomix Snapshot:** `docs/P08/P08_FINAL_HANDOVER_4c2221d_SNAPSHOT.json`
+- **Repomix Source Commit SHA:** `4c2221ddceeb8902a236f3bfb15af20d6d80f713` (exported via `git archive --format=zip`)
+- **Repomix Version:** `v1.19.0`
+- **Snapshot File Count:** `725` files (`0` suspicious files; secrets, `.env`, `.trx`, build outputs, and prior snapshots excluded)
+- **Snapshot Size:** `18,761,027` bytes
+- **SHA-256 Checksum:** `5E120A37CF59F865C7D3A53D46F209B20428D0A0A2591A16F58EC630BD8A6545`
+- **JSON Validation:** `TRUE` (`ConvertFrom-Json` succeeded)
+- **Generated Timestamp (UTC):** `2026-12-13T08:53:55Z`
+- **Included Final Handover Artifacts:** `docs/GAP_REGISTER.csv` (10 registered gaps: `GAP-P08-001`..`009`, P02-owned `GAP-P02-001`), `docs/P08/P08_CONDITIONAL_ACCEPTANCE_AND_P09_HANDOVER.md`, reconciled `docs/P08/gap-analysis/P08_NON_BLOCKING_GAP_REGISTER.md`, and updated `Manufacturing_Full_V1_Execution_Tracker.xlsx` (Row 13 P08 conditional acceptance).
