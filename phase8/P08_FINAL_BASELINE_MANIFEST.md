@@ -47,3 +47,34 @@
   - Business-owner acceptance (DEC-06, Jobin-specific decisions) and branch merge remain **pending**.
   - Live Shopify Admin API and live carrier provider qualification remain **deployment prerequisites** (no live provider qualification claimed).
   - Historical snapshots (`P08_FINAL_COMMITTED_46d8f31_SNAPSHOT.json`, `P08_FINAL_WORKING_TREE_63e229e_SNAPSHOT.json`) are preserved untouched.
+
+---
+
+## Authoritative Final Corrective Baseline (Prompt 02–03D Handover — `7d9fceb`)
+
+- **Branch:** `phase/P08-physical-dispatch-shopify-tracking`
+- **Exact Pushed Commit SHA:** `7d9fceb7f6f727dfe65b4261b046e6bebbdf9766` (`feat(p08): complete fulfilment and carrier corrective implementation`)
+- **Previous Baseline Reference:** `e19096e22fc5b1af6c6051ff9cf8bb4a1b061d38` (`e19096e`, parent of `7d9fceb`) / `e71f8df33a6195357f8f589145f2d3a3710dd6c7`
+- **Authoritative Repomix Snapshot:** `docs/P08/P08_FINAL_COMMITTED_7d9fceb_SNAPSHOT.json`
+- **Repomix Source Commit SHA:** `7d9fceb7f6f727dfe65b4261b046e6bebbdf9766` (exported via `git archive --format=zip`)
+- **Repomix Version:** `v1.19.0`
+- **Snapshot File Count:** `723` files (`0` suspicious files; secrets, `.env`, `.trx`, build outputs, and prior snapshots excluded)
+- **Snapshot Size:** `18,734,756` bytes
+- **SHA-256 Checksum:** `344D63DA80879C83324ABC52555078D0841E604BDC1A09ABC3B71B4858627E76`
+- **JSON Validation:** `TRUE` (`ConvertFrom-Json` succeeded)
+- **Generated Timestamp (UTC):** `2026-12-13T05:53:14Z`
+- **Verification Evidence:**
+  - **Backend PostgreSQL 17 Regression:** **551 / 551 passed** (`0 failed, 0 skipped`, 16m 29s; `tests/Manufacturing.Tests/TestResults/p08_c03d_full_backend_pg17.trx`)
+  - **Frontend Regression (P03–P08):** **65 / 65 passed** (`0 failed, 0 skipped`, 614ms)
+  - **Migration Verification:** **29 EF Core migrations** unchanged, cleanly applied in PostgreSQL 17 Testcontainers; Release build 0 errors
+- **Completion References:**
+  - Prompt 02 / 02A / 02B: `docs/P08/P08_CORRECTIVE_PROMPT_02_PAYMENT_CONCURRENCY_REPORT.md`
+  - Prompt 02C: `docs/P08/P08_CORRECTIVE_PROMPT_02C_FINAL_DISPOSITION.md`
+  - Prompt 03 / 03A / 03B / 03C / 03D: `docs/P08/P08_CORRECTIVE_PROMPT_03_FINAL_INTEGRATED_ACCEPTANCE_REPORT.md`
+- **Remaining Limitations (Formal Business Acceptance Pending):**
+  - Delhivery authenticated staging/production qualification.
+  - Delhivery Download Document API verification (requires authenticated Delhivery One portal onboarding).
+  - Defensive Delhivery status mappings (`Pending`, `Cancelled`, `Lost`, `Damaged`) pending authenticated confirmation.
+  - Shopify live Admin API qualification.
+  - DEC-06 and Jobin business-owner UAT.
+  - Prompt 02 Option A (`RecordPaymentEvidenceAsync` request-level idempotency under P02 ownership) pending explicit senior decision.
