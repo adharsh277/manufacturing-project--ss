@@ -11,7 +11,8 @@
 
 | Run | Exact Command | Passed | Failed | Skipped | Total | Duration | TRX Artifact |
 |---|---|---:|---:|---:|---:|---|---|
-| **Full Unfiltered P01–P10 Regression (PG17)** | `dotnet test tests/Manufacturing.Tests/Manufacturing.Tests.csproj -c Release --no-build --logger "trx;LogFileName=p10_prompt09_full_regression_pg17.trx"` | `581` | `1` | `0` | `582` | `30 m 57 s` | `tests/Manufacturing.Tests/TestResults/p10_prompt09_full_regression_pg17.trx` |
+| **WP05 Clean Integrated P01–P10 Regression (PG17)** | `dotnet test tests/Manufacturing.Tests/Manufacturing.Tests.csproj -c Release --no-build --logger "trx;LogFileName=p10_wp05_integrated_regression_pg17.trx"` | `587` | `0` | `0` | `587` | `25 m 40 s` | `tests/Manufacturing.Tests/TestResults/p10_wp05_integrated_regression_pg17.trx` |
+| **Full Unfiltered P01–P10 Regression (Historical Prompt 09, PG17)** | `dotnet test tests/Manufacturing.Tests/Manufacturing.Tests.csproj -c Release --no-build --logger "trx;LogFileName=p10_prompt09_full_regression_pg17.trx"` | `581` | `1` | `0` | `582` | `30 m 57 s` | `tests/Manufacturing.Tests/TestResults/p10_prompt09_full_regression_pg17.trx` |
 | **Isolated Repro of Single Failed P05 Test (PG17)** | `dotnet test tests/Manufacturing.Tests/Manufacturing.Tests.csproj -c Release --no-build --filter "FullyQualifiedName~SplitBundle_ConservesQuantities_CreatesLineage_ExcludesDoubleCount_BlocksInvalidAndRepeatedSplits_AndSupportsReplay" --logger "trx;LogFileName=p10_prompt09_p05_repro_pg17.trx"` | `1` | `0` | `0` | `1` | `21 s` | `tests/Manufacturing.Tests/TestResults/p10_prompt09_p05_repro_pg17.trx` |
 | **Prompt 08 Focused P10 Reporting (PG17)** | `dotnet test tests/Manufacturing.Tests/Manufacturing.Tests.csproj -c Release --no-build --filter "FullyQualifiedName~Manufacturing.Tests.Reporting" --logger "trx;LogFileName=p10_prompt08_reporting_pg17.trx"` | `7` | `0` | `0` | `7` | `15 s` | `tests/Manufacturing.Tests/TestResults/p10_prompt08_reporting_pg17.trx` |
 

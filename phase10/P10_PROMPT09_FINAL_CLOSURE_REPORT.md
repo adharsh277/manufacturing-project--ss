@@ -46,3 +46,25 @@ The closure decision is **`READY WITH DOCUMENTED LIMITATIONS`** (and **not** for
 
 - **Open P10 Business Decisions (5):** `P10-DEC-01` (material valuation), `P10-DEC-02` (labour rate source), `P10-DEC-03` (missing-rate suppression policy), `P10-DEC-04` (accounting export format & dedicated permission), `P10-DEC-05` (delivery-risk & exception thresholds).
 - **Inherited Open Gaps (19):** `GAP-P02-001`, `GAP-P08-001`..`GAP-P08-009`, `GAP-P09-001`..`GAP-P09-007c` — all preserved untouched.
+
+---
+
+## 5. WP01–WP05 Corrective Reconciliation Addendum
+
+| Area | Final Disposition |
+|---|---|
+| Reporting foundation | Substantially accepted |
+| Late-order ownership | **WP01 PASS** |
+| Costing qualification | **WP02 PARTIAL — approval dependency** |
+| Exact physical genealogy | **WP03 PASS** |
+| Genealogy security | **WP04 PASS** |
+| Export integrity | **WP04 PASS** |
+| VA-12 | **Verified (Technical / Fixture) — live policy approvals open** |
+| Integrated regression (PG17) | **587 / 587 PASSED** (`p10_wp05_integrated_regression_pg17.trx`, `25m 40s`; original `581/582` TRX preserved) |
+| Live browser walkthrough | **NOT VERIFIED** |
+| P10 merge | **NOT AUTHORIZED** |
+| P11 progression | **PENDING P10 closure** |
+| Production authorization | **NOT AUTHORIZED** |
+
+- **Git Commit Chain:** `44427d6ec4e5a4ff5b9e2379fb3f6bdad9161323` (P09 merge / P10 entry) → `df9a2ccdfc3f21891673edb357ed4eb4cf39e635` (P10 implementation commit) → uncommitted WP01–WP05 corrective working tree.
+- **Final WP05 Working-Tree Snapshot (Uncommitted):** `docs/P10/P10_WP05_FINAL_WORKING_TREE_SNAPSHOT.json` (Repomix `1.19.0`, `807` files, `20,210,172` bytes, `4,853,707` tokens, SHA-256 `68E37AE4B1F93AF1159FC3C892F4ABEB85AAF04E8942FC871F6BBD56F359DDED`).
