@@ -59,3 +59,25 @@
   - Complete Frontend P03–P09 Regression: **72 / 72 passed** (`0 failed, 0 skipped`, `1409ms`).
   - VA-10 Persisted Readback JSON: `tests/Manufacturing.Tests/TestResults/p09_c03_va10_persisted_readback.json`.
   - Live Browser E2E (Prompt 05): `DEFERRED / NOT VERIFIED` (`GAP-P09-007`).
+
+---
+
+## Authoritative Final Committed-Source Closure Snapshot (Corrective Prompts 07–08 — `7e710e7`)
+
+- **Branch:** `phase/P09-customer-returns-and-stock-disposition`
+- **Exact Pushed Implementation Commit SHA:** `7e710e720846ae7e98ed26e7e389021a758528e3` (`fix(p09): complete bounded UI security corrections and final verification`)
+- **Previous Reviewed Baseline SHA:** `48e0b550f0e8d027f1ce0b236f9ce35a637277fd`
+- **Snapshot Path:** `docs/P09/P09_FINAL_COMMITTED_7e710e7_SNAPSHOT.json`
+- **Synopsis Path:** `docs/P09/P09_FINAL_COMMITTED_SOURCE_SYNOPSIS.md`
+- **Revision Type:** `COMMITTED_SOURCE_VIA_GIT_ARCHIVE` (exported from isolated `git archive` of `7e710e720846ae7e98ed26e7e389021a758528e3`; represents exact committed source at `7e710e7` with zero uncommitted or later changes included)
+- **Repomix Version:** `v1.19.0`
+- **Generated At (UTC):** `2026-12-14T06:18:33Z`
+- **File Count / Size:** `764` files / `19,842,374` bytes (`4,760,141` tokens)
+- **JSON Validation / Security:** `TRUE` (`JSON.parse` succeeded) / `No suspicious files detected`
+- **SHA-256:** `682CD50B08A9EB8F3F7AFABCA635B95CF2BE4E6EF56D5F4B96F8F635244D0FC9`
+- **Exclusions:** `.git/**, bin/**, obj/**, node_modules/**, TestResults/**, **/*.trx, docs/**/*SNAPSHOT*.json*, *.env, .env*`
+- **Final Verification Evidence (Preserved Outside Snapshot):**
+  - Complete Backend Release PG17 Regression: **575 / 575 passed** (`0 failed, 0 skipped`, `16m 35s`, `tests/Manufacturing.Tests/TestResults/p09_c08_full_backend_pg17.trx`).
+  - Focused `Manufacturing.Tests.Returns` PG17 Regression: **24 / 24 passed** (`0 failed, 0 skipped`, `33s`, `tests/Manufacturing.Tests/TestResults/p09_c07_bounded_security_ui_pg17.trx`).
+  - Complete Frontend P03–P09 Regression: **74 / 74 passed** (`0 failed, 0 skipped`, `2.37s`).
+  - Live Browser Walkthrough (Prompt 08): `NOT VERIFIED` (`GAP-P09-007c` — Chrome DevTools `DevToolsActivePort` unavailable).
