@@ -1,0 +1,72 @@
+{
+  "Scenario": "VA-10 Integrated PostgreSQL 17 Acceptance",
+  "TimestampUtc": "2026-12-14T05:15:06.2310943Z",
+  "Shipment": {
+    "shipmentId": "261ba9c3-8248-4a09-b3d2-680dfeacbd24",
+    "shipmentNumber": "VA10-SHP-6a1e5e080bb94",
+    "shipmentLineId": "d94a63b6-d86e-457e-88aa-3984189a18e4",
+    "DispatchedQuantity": 6
+  },
+  "CustomerReturn": {
+    "Id": "ff76786b-a417-481c-9198-aeefd4382d44",
+    "ReturnNumber": "RMA-20261214-CD05DA6F",
+    "Status": "Disposed",
+    "Authorized": 2,
+    "Received": 2,
+    "Restocked": 1,
+    "Quarantined": 1
+  },
+  "Receipt": {
+    "Id": "a92df8ee-20d0-4529-83b9-babe5358e995",
+    "ReceivedQuantity": 2,
+    "ReceivingLocationId": "7b90f33d-cec6-4d4f-8d37-4cb32ec7744a",
+    "StockMovementId": "2ed454da-2c74-4bb1-b2b9-2be3373625d2"
+  },
+  "Dispositions": [
+    {
+      "Id": "4117260d-22e2-4309-b1ce-839804cc15ee",
+      "Type": "Restock",
+      "Quantity": 1,
+      "CustomerReturnReceiptId": "a92df8ee-20d0-4529-83b9-babe5358e995",
+      "StockMovementOutId": "c213c0d8-da35-4fcc-a6f7-e933650694ac",
+      "StockMovementInId": "667ec59f-61e7-41f6-affa-f6091c095b89"
+    },
+    {
+      "Id": "d29fb4f0-a5b7-40f5-a111-122b5b968e05",
+      "Type": "Quarantine",
+      "Quantity": 1,
+      "CustomerReturnReceiptId": "a92df8ee-20d0-4529-83b9-babe5358e995",
+      "StockMovementOutId": "4954ae6b-9f20-41af-a94d-a607f89086e7",
+      "StockMovementInId": "ad9edfd6-de81-4f5b-9c45-4e48bf2749c2"
+    }
+  ],
+  "Balances": {
+    "PendingInspection": 0.0000,
+    "Eligible": 1.0000,
+    "Held": 1.0000
+  },
+  "FinancialFollowUp": {
+    "Id": "516a0218-82c9-45a6-b5d8-6a6f116f898e",
+    "Status": "CompletedExternally",
+    "Type": "CreditNote",
+    "ExternalReferenceNumber": "CN-VA10-001",
+    "Amount": 1200,
+    "CurrencyCode": "INR"
+  },
+  "ConcurrencyRace": {
+    "RemainingBeforeRace": 4,
+    "CompetingRequests": 2,
+    "Succeeded": 1,
+    "Conflicted": 1,
+    "TotalLiveEntitlement": 6
+  },
+  "AuditEventTypes": [
+    "CustomerReturnAuthorized",
+    "CustomerReturnReceived",
+    "CustomerReturnDisposed",
+    "CustomerReturnDisposed",
+    "ReturnFinancialFollowUpUpdated",
+    "ReturnFinancialFollowUpUpdated"
+  ],
+  "MovementCount": 5
+}

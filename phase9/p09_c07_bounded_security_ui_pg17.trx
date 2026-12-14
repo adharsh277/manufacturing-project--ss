@@ -1,0 +1,502 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="c52b20e2-04bb-42fc-982a-eb23b1608925" name="LENOVO@HYDRA 2026-12-14 10:39:25" runUser="HYDRA\LENOVO" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-14T10:39:25.7902775+05:30" queuing="2026-12-14T10:39:25.7902778+05:30" start="2026-12-14T10:38:48.8724133+05:30" finish="2026-12-14T10:39:49.1010713+05:30" />
+  <TestSettings name="default" id="cd018c6f-7ecc-424a-a1d9-c4bf584a57fe">
+    <Deployment runDeploymentRoot="LENOVO_HYDRA_2026-12-14_10_39_25" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="5bd4f7ee-587f-4698-a9bf-f516d3f03e5e" testId="74fa80f9-332a-36d5-a9c0-c6b4196079e0" testName="Manufacturing.Tests.Returns.P09Corrective07SecurityAndReadbackTests.WP01_SeededAdministratorHasReturnsPermissions_AndUnauthorizedUserDenied" computerName="HYDRA" duration="00:00:00.5995873" startTime="2026-12-14T10:39:34.2200062+05:30" endTime="2026-12-14T10:39:34.8201271+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5bd4f7ee-587f-4698-a9bf-f516d3f03e5e" />
+    <UnitTestResult executionId="2811cc10-8f77-40d7-922f-74735baef1c9" testId="855bb2a1-d2b0-b374-c00c-b3f66b2bff49" testName="Manufacturing.Tests.Returns.P09FoundationAndRlsTests.P09_Migration30_AppliesCleanly_WithRlsAndConstraints" computerName="HYDRA" duration="00:00:01.2022013" startTime="2026-12-14T10:39:43.2452445+05:30" endTime="2026-12-14T10:39:44.4479444+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2811cc10-8f77-40d7-922f-74735baef1c9" />
+    <UnitTestResult executionId="77d0817f-42b7-48bb-9230-89ddbe31a24c" testId="21330184-d760-36ce-e909-f17593929bb8" testName="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.ReceiptAndDispositionIdempotency_CompleteFingerprintsRejectMaterialChanges" computerName="HYDRA" duration="00:00:01.1598738" startTime="2026-12-14T10:39:30.5392317+05:30" endTime="2026-12-14T10:39:31.6988603+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="77d0817f-42b7-48bb-9230-89ddbe31a24c" />
+    <UnitTestResult executionId="61792c99-8098-48ec-9983-1a49dbe10757" testId="7fe2e209-185a-86df-9f34-bae2e673b9dc" testName="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.AuthorizationReplay_ExactReplayPreservesEntitlement_ChangedPayloadRejected" computerName="HYDRA" duration="00:00:00.9039614" startTime="2026-12-14T10:39:33.3152310+05:30" endTime="2026-12-14T10:39:34.2194572+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="61792c99-8098-48ec-9983-1a49dbe10757" />
+    <UnitTestResult executionId="d5155ff7-5a93-465d-a023-443f1e883e60" testId="c4a037d6-3dc7-80a5-75b0-226e3c961f13" testName="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario4_MultipleReceiptsAndPartialDispositions_EnforceReceiptCapsAndDeterministicFifo" computerName="HYDRA" duration="00:00:01.5101522" startTime="2026-12-14T10:39:35.7460360+05:30" endTime="2026-12-14T10:39:37.2566941+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d5155ff7-5a93-465d-a023-443f1e883e60" />
+    <UnitTestResult executionId="201318d6-0581-4568-9749-b1e8d1746c5b" testId="fa59e586-5a0a-382a-d068-91b28f0b8b4d" testName="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.ReworkContainment_RejectsReworkDisposition_WhileQuarantineRemainsUsable" computerName="HYDRA" duration="00:00:00.7593510" startTime="2026-12-14T10:39:31.6995319+05:30" endTime="2026-12-14T10:39:32.4587576+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="201318d6-0581-4568-9749-b1e8d1746c5b" />
+    <UnitTestResult executionId="857a25e3-06d0-48c0-8187-53ace1f725d8" testId="d84e3a75-9f49-405a-a046-6458a26f422b" testName="Manufacturing.Tests.Returns.P09DispositionAndFinancialFollowUpTests.ExternalFinancialFollowUp_AndPermissionEnforcement_WorkWithoutMutatingStock" computerName="HYDRA" duration="00:00:00.6116212" startTime="2026-12-14T10:39:42.6329738+05:30" endTime="2026-12-14T10:39:43.2448637+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="857a25e3-06d0-48c0-8187-53ace1f725d8" />
+    <UnitTestResult executionId="f90c59ee-84e1-4a94-acc5-de0e1676156e" testId="f0c10141-f990-b74f-a45f-bf3cb2aa9cde" testName="Manufacturing.Tests.Returns.P09FoundationAndRlsTests.P09_Permissions_AreRegisteredInCatalog" computerName="HYDRA" duration="00:00:00.0052024" startTime="2026-12-14T10:39:44.4481998+05:30" endTime="2026-12-14T10:39:44.4549649+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f90c59ee-84e1-4a94-acc5-de0e1676156e" />
+    <UnitTestResult executionId="1356247e-9da7-4e96-a6c1-3d9e28d5f7bb" testId="da8cc0fe-29a0-cde9-81bd-b905ddbe0c95" testName="Manufacturing.Tests.Returns.P09Corrective07SecurityAndReadbackTests.WP02AndWP04_SiteScopedListIsolation_AdminVisibility_CrossOrgIsolation_AndFinancialReadback" computerName="HYDRA" duration="00:00:00.9252804" startTime="2026-12-14T10:39:34.8203033+05:30" endTime="2026-12-14T10:39:35.7458204+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1356247e-9da7-4e96-a6c1-3d9e28d5f7bb" />
+    <UnitTestResult executionId="1c5f88f9-ce84-476a-9083-b91e6a36bac7" testId="5ca35d00-f031-f008-0069-e3aed219734d" testName="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Authorize_Vs_Cancel_ObservesCommittedCancellation_NeverExceedsShipped" computerName="HYDRA" duration="00:00:10.9759451" startTime="2026-12-14T10:39:14.8010207+05:30" endTime="2026-12-14T10:39:25.7486875+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1c5f88f9-ce84-476a-9083-b91e6a36bac7" />
+    <UnitTestResult executionId="9a4e4a6e-c073-4441-a761-b6a8a6ce5b7b" testId="cbc5767b-bc9a-4b21-6cba-183c27b0aa1d" testName="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Authorize_Vs_PartialClose_ObservesReleasedEntitlement_NeverExceedsShipped" computerName="HYDRA" duration="00:00:00.8470948" startTime="2026-12-14T10:39:29.6882333+05:30" endTime="2026-12-14T10:39:30.5355415+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a4e4a6e-c073-4441-a761-b6a8a6ce5b7b" />
+    <UnitTestResult executionId="3f1ca35b-2956-4b0e-83a1-2919b5a51afc" testId="d5115bdc-38f3-e985-5465-df5647ef6c40" testName="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Receipt_Vs_Close_PreservesConsumedEntitlement" computerName="HYDRA" duration="00:00:00.7759182" startTime="2026-12-14T10:39:28.9124800+05:30" endTime="2026-12-14T10:39:29.6879384+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3f1ca35b-2956-4b0e-83a1-2919b5a51afc" />
+    <UnitTestResult executionId="c1a91ab3-6174-4acc-8883-ba6e157b9df4" testId="a9ef36e4-9283-a299-3340-0913ec2ea7b3" testName="Manufacturing.Tests.Returns.P09DispositionAndFinancialFollowUpTests.AllFourDispositions_Idempotency_ExcessRejection_AndReservationExclusion_WorkAtomically" computerName="HYDRA" duration="00:00:00.9040947" startTime="2026-12-14T10:39:41.7283536+05:30" endTime="2026-12-14T10:39:42.6328077+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c1a91ab3-6174-4acc-8883-ba6e157b9df4" />
+    <UnitTestResult executionId="fc39e899-d838-4390-b9c2-4c93546320c6" testId="ad483454-a0d4-a43b-0a91-6c9edfa22b8e" testName="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Receipts_AgainstSameAuthorizedQty_NeverExceedAuthorized" computerName="HYDRA" duration="00:00:01.7265987" startTime="2026-12-14T10:39:27.1862106+05:30" endTime="2026-12-14T10:39:28.9114896+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc39e899-d838-4390-b9c2-4c93546320c6" />
+    <UnitTestResult executionId="7af29424-1397-4817-a23c-6342d81cfe49" testId="d8a23084-cea3-3523-160d-e92e1be88d13" testName="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Receipt_Vs_Cancel_SerializesCleanly_NoInconsistentEntitlement" computerName="HYDRA" duration="00:00:01.4330517" startTime="2026-12-14T10:39:25.7676129+05:30" endTime="2026-12-14T10:39:27.1842537+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7af29424-1397-4817-a23c-6342d81cfe49" />
+    <UnitTestResult executionId="1d1f6e54-26d7-43d3-9d5b-f3fe2d9dbbec" testId="b727f806-6ad8-b35a-cdb4-b1c23f3b48fe" testName="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario1_ValidReceiptLineage_AndRecordedCustodyTransfer_PreservesCompleteProvenance" computerName="HYDRA" duration="00:00:00.8381728" startTime="2026-12-14T10:39:40.8897010+05:30" endTime="2026-12-14T10:39:41.7280789+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d1f6e54-26d7-43d3-9d5b-f3fe2d9dbbec" />
+    <UnitTestResult executionId="f95ce142-a79b-46a1-bbb3-4bc2733c47d0" testId="60f94126-b642-5f86-0104-be7efb9fd52f" testName="Manufacturing.Tests.Returns.P09IntegratedVA10AcceptanceTests.VA10_CompleteIntegratedJourney_PersistedReadbacks_Concurrency_Replay_AndFinanceBoundaries" computerName="HYDRA" duration="00:00:01.1498756" startTime="2026-12-14T10:39:45.1093717+05:30" endTime="2026-12-14T10:39:46.2598297+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f95ce142-a79b-46a1-bbb3-4bc2733c47d0" />
+    <UnitTestResult executionId="2a3d5b37-ede0-4eee-bff9-d6a5d459436a" testId="071483f1-a1f3-ac02-8fa0-101e465260f1" testName="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario2And6_InvalidUnrelatedMismatchedLineOrCrossTenantReceipt_RejectedWithZeroMovements" computerName="HYDRA" duration="00:00:01.4893827" startTime="2026-12-14T10:39:38.5145459+05:30" endTime="2026-12-14T10:39:40.0041980+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2a3d5b37-ede0-4eee-bff9-d6a5d459436a" />
+    <UnitTestResult executionId="2128cda9-fca1-480e-ae42-c9c88e12b9cc" testId="de8c676f-51c3-3d89-bdef-7b17498017f2" testName="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario3And6_WrongSourceLocation_RejectedEvenWhenOtherPendingInspectionStockExistsThere" computerName="HYDRA" duration="00:00:00.8848428" startTime="2026-12-14T10:39:40.0045443+05:30" endTime="2026-12-14T10:39:40.8894727+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2128cda9-fca1-480e-ae42-c9c88e12b9cc" />
+    <UnitTestResult executionId="6a8f0932-55a2-45f9-9f04-3db848c11cac" testId="82e7c8ee-a000-ba3c-a759-bda1b777d918" testName="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.FinancialFollowUpValidation_EnforcesEvidenceAmountCurrencyAndTransitions" computerName="HYDRA" duration="00:00:00.8556712" startTime="2026-12-14T10:39:32.4590780+05:30" endTime="2026-12-14T10:39:33.3149478+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a8f0932-55a2-45f9-9f04-3db848c11cac" />
+    <UnitTestResult executionId="7259b505-ff14-4be4-af75-b97a27ec78c4" testId="517ff1b3-d399-0747-83cc-549156950879" testName="Manufacturing.Tests.Returns.P09ReturnAuthorizationAndReceiptTests.CancelBeforeReceipt_AndPartialCloseReleasesUnusedEntitlement_Only" computerName="HYDRA" duration="00:00:00.9467823" startTime="2026-12-14T10:39:46.9628369+05:30" endTime="2026-12-14T10:39:47.9101944+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7259b505-ff14-4be4-af75-b97a27ec78c4" />
+    <UnitTestResult executionId="7dd172b8-e937-4510-8735-bfaf3753acc7" testId="014d40ee-624e-ab27-3b94-33968bcc675b" testName="Manufacturing.Tests.Returns.P09FoundationAndRlsTests.P09_Constraints_RejectInvalidQuantities_AndIsolateTenants" computerName="HYDRA" duration="00:00:00.6536276" startTime="2026-12-14T10:39:44.4552456+05:30" endTime="2026-12-14T10:39:45.1091473+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7dd172b8-e937-4510-8735-bfaf3753acc7" />
+    <UnitTestResult executionId="a5864664-0fe7-4b8d-a038-6c1b4c3bda6a" testId="df9e5c29-f29f-4e10-531f-270733c6f744" testName="Manufacturing.Tests.Returns.P09ReturnAuthorizationAndReceiptTests.VA10_AuthorizeReceiveReplay_AndConcurrentEntitlementRace_NeverExceedsShippedSix" computerName="HYDRA" duration="00:00:00.7019049" startTime="2026-12-14T10:39:46.2603353+05:30" endTime="2026-12-14T10:39:46.9626754+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a5864664-0fe7-4b8d-a038-6c1b4c3bda6a" />
+    <UnitTestResult executionId="477ca8de-eca3-445f-8d38-cf6290ba8fa8" testId="92fd4efd-ee3d-1fbd-70d1-d2845977d34f" testName="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario5_TwoReturnsSharingSameVariantSiteAndLocation_IsolatedCompletelyAndConcurrently" computerName="HYDRA" duration="00:00:01.2569722" startTime="2026-12-14T10:39:37.2570158+05:30" endTime="2026-12-14T10:39:38.5142446+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="477ca8de-eca3-445f-8d38-cf6290ba8fa8" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Manufacturing.Tests.Returns.P09FoundationAndRlsTests.P09_Permissions_AreRegisteredInCatalog" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="f0c10141-f990-b74f-a45f-bf3cb2aa9cde">
+      <Execution id="f90c59ee-84e1-4a94-acc5-de0e1676156e" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09FoundationAndRlsTests" name="P09_Permissions_AreRegisteredInCatalog" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09DispositionAndFinancialFollowUpTests.ExternalFinancialFollowUp_AndPermissionEnforcement_WorkWithoutMutatingStock" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="d84e3a75-9f49-405a-a046-6458a26f422b">
+      <Execution id="857a25e3-06d0-48c0-8187-53ace1f725d8" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09DispositionAndFinancialFollowUpTests" name="ExternalFinancialFollowUp_AndPermissionEnforcement_WorkWithoutMutatingStock" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario1_ValidReceiptLineage_AndRecordedCustodyTransfer_PreservesCompleteProvenance" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="b727f806-6ad8-b35a-cdb4-b1c23f3b48fe">
+      <Execution id="1d1f6e54-26d7-43d3-9d5b-f3fe2d9dbbec" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests" name="Scenario1_ValidReceiptLineage_AndRecordedCustodyTransfer_PreservesCompleteProvenance" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09IntegratedVA10AcceptanceTests.VA10_CompleteIntegratedJourney_PersistedReadbacks_Concurrency_Replay_AndFinanceBoundaries" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="60f94126-b642-5f86-0104-be7efb9fd52f">
+      <Execution id="f95ce142-a79b-46a1-bbb3-4bc2733c47d0" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09IntegratedVA10AcceptanceTests" name="VA10_CompleteIntegratedJourney_PersistedReadbacks_Concurrency_Replay_AndFinanceBoundaries" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09Corrective07SecurityAndReadbackTests.WP01_SeededAdministratorHasReturnsPermissions_AndUnauthorizedUserDenied" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="74fa80f9-332a-36d5-a9c0-c6b4196079e0">
+      <Execution id="5bd4f7ee-587f-4698-a9bf-f516d3f03e5e" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09Corrective07SecurityAndReadbackTests" name="WP01_SeededAdministratorHasReturnsPermissions_AndUnauthorizedUserDenied" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09Corrective07SecurityAndReadbackTests.WP02AndWP04_SiteScopedListIsolation_AdminVisibility_CrossOrgIsolation_AndFinancialReadback" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="da8cc0fe-29a0-cde9-81bd-b905ddbe0c95">
+      <Execution id="1356247e-9da7-4e96-a6c1-3d9e28d5f7bb" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09Corrective07SecurityAndReadbackTests" name="WP02AndWP04_SiteScopedListIsolation_AdminVisibility_CrossOrgIsolation_AndFinancialReadback" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Receipts_AgainstSameAuthorizedQty_NeverExceedAuthorized" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="ad483454-a0d4-a43b-0a91-6c9edfa22b8e">
+      <Execution id="fc39e899-d838-4390-b9c2-4c93546320c6" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests" name="Concurrent_Receipts_AgainstSameAuthorizedQty_NeverExceedAuthorized" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario3And6_WrongSourceLocation_RejectedEvenWhenOtherPendingInspectionStockExistsThere" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="de8c676f-51c3-3d89-bdef-7b17498017f2">
+      <Execution id="2128cda9-fca1-480e-ae42-c9c88e12b9cc" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests" name="Scenario3And6_WrongSourceLocation_RejectedEvenWhenOtherPendingInspectionStockExistsThere" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09DispositionAndFinancialFollowUpTests.AllFourDispositions_Idempotency_ExcessRejection_AndReservationExclusion_WorkAtomically" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="a9ef36e4-9283-a299-3340-0913ec2ea7b3">
+      <Execution id="c1a91ab3-6174-4acc-8883-ba6e157b9df4" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09DispositionAndFinancialFollowUpTests" name="AllFourDispositions_Idempotency_ExcessRejection_AndReservationExclusion_WorkAtomically" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09FoundationAndRlsTests.P09_Migration30_AppliesCleanly_WithRlsAndConstraints" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="855bb2a1-d2b0-b374-c00c-b3f66b2bff49">
+      <Execution id="2811cc10-8f77-40d7-922f-74735baef1c9" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09FoundationAndRlsTests" name="P09_Migration30_AppliesCleanly_WithRlsAndConstraints" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09FoundationAndRlsTests.P09_Constraints_RejectInvalidQuantities_AndIsolateTenants" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="014d40ee-624e-ab27-3b94-33968bcc675b">
+      <Execution id="7dd172b8-e937-4510-8735-bfaf3753acc7" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09FoundationAndRlsTests" name="P09_Constraints_RejectInvalidQuantities_AndIsolateTenants" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Authorize_Vs_PartialClose_ObservesReleasedEntitlement_NeverExceedsShipped" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="cbc5767b-bc9a-4b21-6cba-183c27b0aa1d">
+      <Execution id="9a4e4a6e-c073-4441-a761-b6a8a6ce5b7b" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests" name="Concurrent_Authorize_Vs_PartialClose_ObservesReleasedEntitlement_NeverExceedsShipped" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.FinancialFollowUpValidation_EnforcesEvidenceAmountCurrencyAndTransitions" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="82e7c8ee-a000-ba3c-a759-bda1b777d918">
+      <Execution id="6a8f0932-55a2-45f9-9f04-3db848c11cac" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests" name="FinancialFollowUpValidation_EnforcesEvidenceAmountCurrencyAndTransitions" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario5_TwoReturnsSharingSameVariantSiteAndLocation_IsolatedCompletelyAndConcurrently" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="92fd4efd-ee3d-1fbd-70d1-d2845977d34f">
+      <Execution id="477ca8de-eca3-445f-8d38-cf6290ba8fa8" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests" name="Scenario5_TwoReturnsSharingSameVariantSiteAndLocation_IsolatedCompletelyAndConcurrently" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Receipt_Vs_Close_PreservesConsumedEntitlement" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="d5115bdc-38f3-e985-5465-df5647ef6c40">
+      <Execution id="3f1ca35b-2956-4b0e-83a1-2919b5a51afc" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests" name="Concurrent_Receipt_Vs_Close_PreservesConsumedEntitlement" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ReturnAuthorizationAndReceiptTests.CancelBeforeReceipt_AndPartialCloseReleasesUnusedEntitlement_Only" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="517ff1b3-d399-0747-83cc-549156950879">
+      <Execution id="7259b505-ff14-4be4-af75-b97a27ec78c4" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ReturnAuthorizationAndReceiptTests" name="CancelBeforeReceipt_AndPartialCloseReleasesUnusedEntitlement_Only" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.AuthorizationReplay_ExactReplayPreservesEntitlement_ChangedPayloadRejected" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="7fe2e209-185a-86df-9f34-bae2e673b9dc">
+      <Execution id="61792c99-8098-48ec-9983-1a49dbe10757" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests" name="AuthorizationReplay_ExactReplayPreservesEntitlement_ChangedPayloadRejected" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.ReceiptAndDispositionIdempotency_CompleteFingerprintsRejectMaterialChanges" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="21330184-d760-36ce-e909-f17593929bb8">
+      <Execution id="77d0817f-42b7-48bb-9230-89ddbe31a24c" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests" name="ReceiptAndDispositionIdempotency_CompleteFingerprintsRejectMaterialChanges" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ReturnAuthorizationAndReceiptTests.VA10_AuthorizeReceiveReplay_AndConcurrentEntitlementRace_NeverExceedsShippedSix" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="df9e5c29-f29f-4e10-531f-270733c6f744">
+      <Execution id="a5864664-0fe7-4b8d-a038-6c1b4c3bda6a" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ReturnAuthorizationAndReceiptTests" name="VA10_AuthorizeReceiveReplay_AndConcurrentEntitlementRace_NeverExceedsShippedSix" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario2And6_InvalidUnrelatedMismatchedLineOrCrossTenantReceipt_RejectedWithZeroMovements" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="071483f1-a1f3-ac02-8fa0-101e465260f1">
+      <Execution id="2a3d5b37-ede0-4eee-bff9-d6a5d459436a" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests" name="Scenario2And6_InvalidUnrelatedMismatchedLineOrCrossTenantReceipt_RejectedWithZeroMovements" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests.Scenario4_MultipleReceiptsAndPartialDispositions_EnforceReceiptCapsAndDeterministicFifo" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="c4a037d6-3dc7-80a5-75b0-226e3c961f13">
+      <Execution id="d5155ff7-5a93-465d-a023-443f1e883e60" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09CorrectiveInventoryLineageTests" name="Scenario4_MultipleReceiptsAndPartialDispositions_EnforceReceiptCapsAndDeterministicFifo" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Receipt_Vs_Cancel_SerializesCleanly_NoInconsistentEntitlement" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="d8a23084-cea3-3523-160d-e92e1be88d13">
+      <Execution id="7af29424-1397-4817-a23c-6342d81cfe49" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests" name="Concurrent_Receipt_Vs_Cancel_SerializesCleanly_NoInconsistentEntitlement" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests.ReworkContainment_RejectsReworkDisposition_WhileQuarantineRemainsUsable" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="fa59e586-5a0a-382a-d068-91b28f0b8b4d">
+      <Execution id="201318d6-0581-4568-9749-b1e8d1746c5b" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09Corrective02IdempotencyFinanceReworkTests" name="ReworkContainment_RejectsReworkDisposition_WhileQuarantineRemainsUsable" />
+    </UnitTest>
+    <UnitTest name="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests.Concurrent_Authorize_Vs_Cancel_ObservesCommittedCancellation_NeverExceedsShipped" storage="d:\infocreon\manufacturing-platform\tests\manufacturing.tests\bin\release\net10.0\manufacturing.tests.dll" id="5ca35d00-f031-f008-0069-e3aed219734d">
+      <Execution id="1c5f88f9-ce84-476a-9083-b91e6a36bac7" />
+      <TestMethod codeBase="D:\INFOCREON\Manufacturing-Platform\tests\Manufacturing.Tests\bin\Release\net10.0\Manufacturing.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Manufacturing.Tests.Returns.P09ConcurrencyAuditTests" name="Concurrent_Authorize_Vs_Cancel_ObservesCommittedCancellation_NeverExceedsShipped" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="74fa80f9-332a-36d5-a9c0-c6b4196079e0" executionId="5bd4f7ee-587f-4698-a9bf-f516d3f03e5e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="855bb2a1-d2b0-b374-c00c-b3f66b2bff49" executionId="2811cc10-8f77-40d7-922f-74735baef1c9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="21330184-d760-36ce-e909-f17593929bb8" executionId="77d0817f-42b7-48bb-9230-89ddbe31a24c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7fe2e209-185a-86df-9f34-bae2e673b9dc" executionId="61792c99-8098-48ec-9983-1a49dbe10757" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4a037d6-3dc7-80a5-75b0-226e3c961f13" executionId="d5155ff7-5a93-465d-a023-443f1e883e60" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa59e586-5a0a-382a-d068-91b28f0b8b4d" executionId="201318d6-0581-4568-9749-b1e8d1746c5b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d84e3a75-9f49-405a-a046-6458a26f422b" executionId="857a25e3-06d0-48c0-8187-53ace1f725d8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f0c10141-f990-b74f-a45f-bf3cb2aa9cde" executionId="f90c59ee-84e1-4a94-acc5-de0e1676156e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="da8cc0fe-29a0-cde9-81bd-b905ddbe0c95" executionId="1356247e-9da7-4e96-a6c1-3d9e28d5f7bb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5ca35d00-f031-f008-0069-e3aed219734d" executionId="1c5f88f9-ce84-476a-9083-b91e6a36bac7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cbc5767b-bc9a-4b21-6cba-183c27b0aa1d" executionId="9a4e4a6e-c073-4441-a761-b6a8a6ce5b7b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5115bdc-38f3-e985-5465-df5647ef6c40" executionId="3f1ca35b-2956-4b0e-83a1-2919b5a51afc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a9ef36e4-9283-a299-3340-0913ec2ea7b3" executionId="c1a91ab3-6174-4acc-8883-ba6e157b9df4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ad483454-a0d4-a43b-0a91-6c9edfa22b8e" executionId="fc39e899-d838-4390-b9c2-4c93546320c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8a23084-cea3-3523-160d-e92e1be88d13" executionId="7af29424-1397-4817-a23c-6342d81cfe49" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b727f806-6ad8-b35a-cdb4-b1c23f3b48fe" executionId="1d1f6e54-26d7-43d3-9d5b-f3fe2d9dbbec" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60f94126-b642-5f86-0104-be7efb9fd52f" executionId="f95ce142-a79b-46a1-bbb3-4bc2733c47d0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="071483f1-a1f3-ac02-8fa0-101e465260f1" executionId="2a3d5b37-ede0-4eee-bff9-d6a5d459436a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="de8c676f-51c3-3d89-bdef-7b17498017f2" executionId="2128cda9-fca1-480e-ae42-c9c88e12b9cc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82e7c8ee-a000-ba3c-a759-bda1b777d918" executionId="6a8f0932-55a2-45f9-9f04-3db848c11cac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="517ff1b3-d399-0747-83cc-549156950879" executionId="7259b505-ff14-4be4-af75-b97a27ec78c4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="014d40ee-624e-ab27-3b94-33968bcc675b" executionId="7dd172b8-e937-4510-8735-bfaf3753acc7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df9e5c29-f29f-4e10-531f-270733c6f744" executionId="a5864664-0fe7-4b8d-a038-6c1b4c3bda6a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="92fd4efd-ee3d-1fbd-70d1-d2845977d34f" executionId="477ca8de-eca3-445f-8d38-cf6290ba8fa8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="24" executed="24" passed="24" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.0.2+dd36e86129 (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:01.69]   Discovering: Manufacturing.Tests&#xD;
+[xUnit.net 00:00:01.92]   Discovered:  Manufacturing.Tests&#xD;
+[xUnit.net 00:00:01.97]   Starting:    Manufacturing.Tests&#xD;
+[testcontainers.org 00:00:00.58] Connected to Docker:&#xD;
+  Host: npipe://./pipe/docker_engine&#xD;
+  Server Version: 29.9.2&#xD;
+  Kernel Version: 6.18.58.1-microsoft-standard-WSL2&#xD;
+  API Version: 1.56&#xD;
+  Operating System: Docker Desktop&#xD;
+  Total Memory: 3.73 GB&#xD;
+  Labels: &#xD;
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli&#xD;
+[testcontainers.org 00:00:01.09] Docker container 5ef0f7475015 created&#xD;
+[testcontainers.org 00:00:01.19] Start Docker container 5ef0f7475015&#xD;
+[testcontainers.org 00:00:02.20] Wait for Docker container 5ef0f7475015 to complete readiness checks&#xD;
+[testcontainers.org 00:00:03.30] Docker container 5ef0f7475015 ready&#xD;
+[testcontainers.org 00:00:03.51] Docker container 913d2cbea1e6 created&#xD;
+[testcontainers.org 00:00:03.54] Start Docker container 913d2cbea1e6&#xD;
+[testcontainers.org 00:00:03.87] Wait for Docker container 913d2cbea1e6 to complete readiness checks&#xD;
+[testcontainers.org 00:00:03.90] Execute "pg_isready --host localhost --dbname manufacturing_test --username postgres" at Docker container 913d2cbea1e6&#xD;
+[testcontainers.org 00:00:05.13] Execute "pg_isready --host localhost --dbname manufacturing_test --username postgres" at Docker container 913d2cbea1e6&#xD;
+[testcontainers.org 00:00:06.23] Execute "pg_isready --host localhost --dbname manufacturing_test --username postgres" at Docker container 913d2cbea1e6&#xD;
+[testcontainers.org 00:00:06.32] Docker container 913d2cbea1e6 ready&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Command[20102]&#xD;
+      Failed executing DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?', @p5='?' (DbType = Guid), @p6='?' (DbType = Guid), @p7='?' (DbType = Int32), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Guid), @p13='?' (DbType = Guid), @p14='?' (DbType = Int32), @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "CustomerReturnLines" ("Id", "AuthorizedQuantity", "CreatedAtUtc", "CustomerReturnId", "LotNumber", "OrderLineId", "OrganizationId", "QuarantinedQuantity", "ReceivedQuantity", "RestockedQuantity", "ReworkQuantity", "ScrappedQuantity", "ShipmentLineId", "SiteId", "Status", "UpdatedAtUtc")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING xmin;&#xD;
+fail: Microsoft.EntityFrameworkCore.Update[10000]&#xD;
+      An exception occurred in the database while saving changes for context type 'Manufacturing.Data.ManufacturingDbContext'.&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23514: new row for relation "CustomerReturnLines" violates check constraint "CK_CustomerReturnLines_AuthorizedQty_Positive"&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23514&#xD;
+          MessageText: new row for relation "CustomerReturnLines" violates check constraint "CK_CustomerReturnLines_AuthorizedQty_Positive"&#xD;
+          SchemaName: public&#xD;
+          TableName: CustomerReturnLines&#xD;
+          ConstraintName: CK_CustomerReturnLines_AuthorizedQty_Positive&#xD;
+          File: execMain.c&#xD;
+          Line: 2090&#xD;
+          Routine: ExecConstraints&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.&lt;&gt;c__DisplayClass30_0`2.&lt;&lt;ExecuteAsync&gt;b__0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23514: new row for relation "CustomerReturnLines" violates check constraint "CK_CustomerReturnLines_AuthorizedQty_Positive"&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23514&#xD;
+          MessageText: new row for relation "CustomerReturnLines" violates check constraint "CK_CustomerReturnLines_AuthorizedQty_Positive"&#xD;
+          SchemaName: public&#xD;
+          TableName: CustomerReturnLines&#xD;
+          ConstraintName: CK_CustomerReturnLines_AuthorizedQty_Positive&#xD;
+          File: execMain.c&#xD;
+          Line: 2090&#xD;
+          Routine: ExecConstraints&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.&lt;&gt;c__DisplayClass30_0`2.&lt;&lt;ExecuteAsync&gt;b__0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteImplementationAsync[TState,TResult](Func`4 operation, Func`4 verifySucceeded, TState state, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Manufacturing.Web.Services.Fulfilment.ShopifyFulfilmentOutboxWorker[0]&#xD;
+      ShopifyFulfilmentOutboxWorker is disabled by configuration (ShopifyOutboxWorker:Enabled=false).&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\INFOCREON\Manufacturing-Platform\src\Manufacturing.Web&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[testcontainers.org 00:00:53.57] Delete Docker container 913d2cbea1e6&#xD;
+[xUnit.net 00:00:57.54]   Finished:    Manufacturing.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
