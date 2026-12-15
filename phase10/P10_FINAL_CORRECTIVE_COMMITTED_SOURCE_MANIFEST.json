@@ -1,0 +1,19 @@
+﻿{
+    "project":  "FDE Manufacturing Platform",
+    "phase":  "P10 - Operational Reporting and Costing",
+    "branch":  "phase/P10-operational-reporting-and-costing",
+    "commit":  "7d7a54c51ec2f11164238e74a7f8a004cee395ad",
+    "commit_message":  "fix(p10): complete corrective verification and evidence reconciliation",
+    "snapshot_file":  "P10_FINAL_CORRECTIVE_COMMITTED_SOURCE_SNAPSHOT.json",
+    "snapshot_sha256":  "5D31088683FD0C4115CAEBCE7CC11A7BFBA7AF984792771193F25BBAC9287223",
+    "backend_regression":  "591/591 passed",
+    "frontend_regression":  "82/82 passed",
+    "release_build":  "0 warnings, 0 errors",
+    "ef_core_migrations":  "30 applied, 0 new, 0 pending model changes",
+    "business_decisions":  "P10-DEC-01 through P10-DEC-05 remain OPEN",
+    "inherited_gaps":  "19 remain OPEN",
+    "browser_walkthrough":  "NOT VERIFIED",
+    "business_uat":  "PENDING",
+    "production_authorization":  "NOT GRANTED",
+    "merge_p11_authorization":  "NOT GRANTED"
+}
